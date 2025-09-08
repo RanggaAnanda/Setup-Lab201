@@ -1,0 +1,10 @@
+masuk ke folder installasi
+
+cek menggunakan dir dan pastikan file install.sh ada
+
+ketikan chmod +x install.sh
+
+./install.sh
+tunggu hinga selesai
+apabila ada pop up enter saja (YES)
+Done bangg
